@@ -1,12 +1,3 @@
-# Correia & Serpa: design
-**Concept: the row of animals.** The logo has a row of black silhouettes under the name. Here they stand across the whole screen and work as the menu: tap one and read what the shop has for it.
-- Colours: white, black and the logo's mint, with a canary accent. Type: Josefin Sans + Lato. Only the range from their own page is listed.
-- Signature motion: the animals walk in, once.
-
-## Contrast (WCAG AA)
-| Pair | Ratio |
-|---|---|
-| preto na menta (#0D1413 on #2FC4A5) | 8.49 |
-| branco no verde (#FFFFFF on #0B6E5E) | 6.17 |
-| texto (#37433F on #FFFFFF) | 10.31 |
-
+# Correia & Serpa: design (cook run 3, 26 Dec 2026)
+Mint and black from the logo; Quicksand (light and round, like the lettering). Their row of animals stands on the hero. Signature: one silhouette morphs into the next. The animals are the ones in their logo: rooster, lizard, dachshund, bird, rabbit, fantail goldfish, duck. Outlines: PhyloPic, public domain; the dachshund is our own edit of a hound and the goldfish is our own drawing. The hero line is their Facebook intro.
+Source: cook_email/run3/src/v_correia.py, build with build.py. Do not edit index.html by hand. Photos are free Unsplash placeholders. Reduced motion shows everything, still.
